@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo - Vinicius Freijanes Girio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact; 
+        }
+        
+        .skill-level {
+            position: relative;
+            height: 8px;
+            background-color: #e0e0e0;
+            border-radius: 9999px;
+            overflow: hidden;
+        }
+        .skill-progress {
+            position: absolute;
+            height: 100%;
+            background-color: #3b82f6;
+            border-radius: 9999px;
+        }
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        @media print {
+            html, body {
+                width: 210mm;
+                height: 297mm;
+                font-size: 9.5pt;
+                line-height: 1.3;
+            }
+            .page-container {
+                box-shadow: none !important;
+                margin: 0 !important;
+                padding: 1.5cm !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .mt-10 { margin-top: 1.5rem !important; }
+            .mb-8 { margin-bottom: 1rem !important; }
+            .mb-6 { margin-bottom: 0.75rem !important; }
+            .mb-4 { margin-bottom: 0.5rem !important; }
+            .gap-8, .md\:gap-12 { gap: 1.5rem !important; }
+            .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem !important; }
+            .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem !important; }
+            .pl-8 { padding-left: 1.25rem !important; }
+            .pb-2 { padding-bottom: 0.25rem !important; }
+            
+            .text-3xl, .sm\:text-4xl { font-size: 20pt !important; }
+            .text-2xl { font-size: 14pt !important; }
+            .text-xl { font-size: 12pt !important; }
+            .text-lg { font-size: 10.5pt !important; }
+            .text-md { font-size: 10pt !important; }
+            .text-sm { font-size: 9pt !important; }
+            p { line-height: 1.35 !important; }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div id="page-container" class="page-container max-w-4xl mx-auto my-8 p-4 sm:p-8 md:p-12 bg-white shadow-2xl rounded-lg">
+        <div class="no-print text-right mb-8">
+            <button onclick="window.print()" class="bg-blue-600 text-white font-bold py-2 px-4 rounded-lg hover:bg-blue-700 transition duration-300">
+                Salvar como PDF / Imprimir
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-8 md:gap-12">
+            
+            <aside class="md:col-span-2 md:border-r-2 md:pr-8 border-gray-200">
+                <div class="text-center md:text-left">
+                    <h1 class="text-3xl sm:text-4xl font-bold text-blue-600">Vinicius Freijanes Girio</h1>
+                    <p class="text-lg text-gray-600 mt-2">Desenvolvedor em Formação</p>
+                </div>
+
+                <div class="mt-10">
+                    <h2 class="text-xl font-bold border-b-2 border-blue-500 pb-2 mb-4">Contato</h2>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-3 text-blue-500 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <a href="mailto:vifreijanes@gmail.com" class="hover:text-blue-600 break-all">vifreijanes@gmail.com</a>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-3 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <span>(22) 997479548</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-3 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>Araruama, Brasil</span>
+                        </li>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-10">
+                    <h2 class="text-xl font-bold border-b-2 border-blue-500 pb-2 mb-4">Habilidades</h2>
+                    <ul id="skills-list" class="space-y-4">
+                        </ul>
+                    <script>
+                        const skills = [
+                            { name: 'Informática', level: 'Especialista', percentage: 100 },
+                            { name: 'Administração', level: 'Avançado', percentage: 100 },
+                            { name: 'Python', level: 'Intermediário', percentage: 65 }
+                        ];
+                
+                        const skillsList = document.getElementById('skills-list');
+                
+                        skills.forEach(skill => {
+                            const listItem = document.createElement('li');
+                            listItem.innerHTML = `
+                                <div class="flex justify-between mb-1">
+                                    <span class="font-semibold">${skill.name}</span>
+                                    <span class="text-sm text-gray-500">${skill.level}</span>
+                                </div>
+                                <div class="skill-level">
+                                    <div class="skill-progress" style="width: ${skill.percentage}%;"></div>
+                                </div>
+                            `;
+                            skillsList.appendChild(listItem);
+                        });
+                    </script>
+                </div>
+
+                <div class="mt-10">
+                    <h2 class="text-xl font-bold border-b-2 border-blue-500 pb-2 mb-4">Idiomas</h2>
+                    <ul class="space-y-2">
+                        <li><span class="font-semibold">Português:</span> Nativo</li>
+                        <li><span class="font-semibold">Inglês:</span> Intermediário</li>
+                    </ul>
+                </div>
+            </aside>
+            
+            <main class="md:col-span-3">
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Resumo Profissional</h2>
+                    <p class="text-gray-700 leading-relaxed">Desenvolvedor em formação com conhecimento em tecnologia e forte interesse em análise de dados, automação de processos e resolução de problemas. Atualmente aprofundando meus conhecimentos em Ciência de Dados e buscando uma oportunidade para aplicar minha dedicação e capacidade de aprendizado rápido, contribuindo ativamente para o sucesso da equipe.</p>
+                </section>
+
+                <section class="mt-10">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Formação</h2>
+                    <div class="relative border-l-2 border-blue-200 pl-8">
+
+                        <div class="mb-8">
+                            <div class="absolute w-4 h-4 bg-blue-500 rounded-full -left-2 mt-1.5"></div>
+                            <p class="text-sm text-gray-500">Setembro 2025 (Cursando)</p>
+                            <h3 class="text-lg font-semibold">Introdução à Ciência de Dados</h3>
+                            <p class="text-md text-gray-600 italic">Santander Open Academy</p>
+                        </div>
+
+                        <div class="mb-8">
+                            <div class="absolute w-4 h-4 bg-blue-500 rounded-full -left-2 mt-1.5"></div>
+                            <p class="text-sm text-gray-500">Janeiro 2023</p>
+                            <h3 class="text-lg font-semibold">Programa Ambiente Jovem</h3>
+                            <p class="text-md text-gray-600 italic">Secretaria de Estado do Ambiente e Sustentabilidade do Rio de Janeiro</p>
+                            <p class="mt-2 text-gray-700">Agente de Transformação Social e Ambiental</p>
+                        </div>
+                        
+                    </div>
+                </section>
+                
+                <section class="mt-10">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Educação</h2>
+                    <div class="relative border-l-2 border-blue-200 pl-8">
+                        <div class="mb-8">
+                            <div>
+                                <div class="absolute w-4 h-4 bg-blue-500 rounded-full -left-2 mt-1.5"></div>
+                                <p class="text-sm text-gray-500">Concluído em Dezembro 2022</p>
+                                <h3 class="text-lg font-semibold">Ensino Médio Técnico – Administração </h3>
+                                <p class="text-md text-gray-600 italic">CIEP Brizolão 148 - Prof. Carlos Elio Vogas da Silva, Araruama, RJ </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
